@@ -1,0 +1,17 @@
+# Financial Lifestyle Analytics Dashboard (Power BI)
+
+This project analyzes personal financial data including:
+- Total Income
+- Total Expense
+- Savings
+- Profit Margin %
+- Payment Mode Analysis
+- Monthly Income vs Expense trends
+
+Tools Used:
+- Power BI
+- DAX
+- Data Modeling
+- Interactive Visualizations
+
+This dashboard helps track financial performance and spending behavior.
